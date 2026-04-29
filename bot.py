@@ -6,7 +6,7 @@ import os
 import asyncio
 
 # --- CONFIGURAÇÕES ---
-TOKEN = "MTQ5ODA1NDEwMDA4NzA3OTAxMw.GZjKnp.4tl4KMBzVwn6xMku1ahW0MliTmRQyopSWRNFuU"
+TOKEN = "MTQ5ODA1NDEwMDA4NzA3OTAxMw.GpzRza.gHfcIKl4SrMT6nn8Wh_2Kv7MQACAYID7EYGhX4"
 CHAVE_PIX = "thiegoprincipal@gmail.com"
 DONO_NOME = "Thiego da silva simoes"
 CIDADE = "sao paulo"
